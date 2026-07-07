@@ -1,3 +1,8 @@
+/**
+ * Functionality: Defines application-wide constant values and configurations.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 export const STATUS_OPTIONS = ['To Do', 'In Progress', 'Done']
 export const PRIORITY_OPTIONS = ['Low', 'Medium', 'High']
 

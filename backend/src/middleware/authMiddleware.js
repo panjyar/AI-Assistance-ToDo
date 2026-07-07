@@ -1,3 +1,8 @@
+/**
+ * Functionality: Middleware to verify JWT tokens and protect routes.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 const jwt = require("jsonwebtoken");
 const asyncHandler = require("express-async-handler");
 const User = require("../models/User");

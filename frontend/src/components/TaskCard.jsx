@@ -1,3 +1,8 @@
+/**
+ * Functionality: UI component representing an individual task card.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 import { useSortable } from '@dnd-kit/sortable'
 import { CSS } from '@dnd-kit/utilities'
 import { CalendarDays, GripVertical, Pencil, Trash2 } from 'lucide-react'

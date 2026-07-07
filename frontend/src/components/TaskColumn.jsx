@@ -1,3 +1,8 @@
+/**
+ * Functionality: Column component for grouping tasks by status.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 import { SortableContext, verticalListSortingStrategy } from '@dnd-kit/sortable'
 import { useDroppable } from '@dnd-kit/core'
 import TaskCard from './TaskCard.jsx'

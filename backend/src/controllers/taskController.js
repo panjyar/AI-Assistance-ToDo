@@ -1,3 +1,8 @@
+/**
+ * Functionality: Handles CRUD operations for tasks (create, read, update, delete, reorder).
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 const asyncHandler = require("express-async-handler");
 const Task = require("../models/Task");
 

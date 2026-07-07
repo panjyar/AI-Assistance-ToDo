@@ -1,3 +1,8 @@
+/**
+ * Functionality: Defines Express routes for authentication endpoints.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 const express = require("express");
 const { signup, login, getMe } = require("../controllers/authController");
 const { protect } = require("../middleware/authMiddleware");

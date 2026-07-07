@@ -1,3 +1,8 @@
+/**
+ * Functionality: UI component for filtering and sorting tasks.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 import { PRIORITY_OPTIONS, STATUS_OPTIONS } from '../utils/constants.js'
 import Field, { inputClass } from './Field.jsx'
 

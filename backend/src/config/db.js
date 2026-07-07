@@ -1,3 +1,8 @@
+/**
+ * Functionality: Manages database connection and configuration for MongoDB.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 const mongoose = require("mongoose");
 
 const connectDB = async () => {

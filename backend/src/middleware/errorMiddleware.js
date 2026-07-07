@@ -1,3 +1,8 @@
+/**
+ * Functionality: Global error handling middleware for the Express application.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 // Catches unknown routes
 const notFound = (req, res, next) => {
   res.status(404);

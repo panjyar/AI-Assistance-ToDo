@@ -1,3 +1,8 @@
+/**
+ * Functionality: Main board component for displaying and managing tasks in columns.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 import { DndContext, PointerSensor, closestCorners, useSensor, useSensors } from '@dnd-kit/core'
 import { arrayMove } from '@dnd-kit/sortable'
 import { STATUS_COLUMNS } from '../utils/constants.js'

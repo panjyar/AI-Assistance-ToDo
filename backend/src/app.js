@@ -1,3 +1,8 @@
+/**
+ * Functionality: Configures and initializes the Express application, middleware, and routes.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 const express = require("express");
 const cors = require("cors");
 

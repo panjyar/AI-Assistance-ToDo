@@ -1,3 +1,8 @@
+/**
+ * Functionality: UI component displayed when there are no tasks or data to show.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 import { ClipboardList } from 'lucide-react'
 
 export default function EmptyState() {

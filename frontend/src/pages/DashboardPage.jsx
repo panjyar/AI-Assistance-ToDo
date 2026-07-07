@@ -1,3 +1,8 @@
+/**
+ * Functionality: Main dashboard page displaying the task board.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 import { useEffect, useMemo, useState } from 'react'
 import { Plus, RefreshCw } from 'lucide-react'
 import { createTask, deleteTask, getTasks, reorderTasks, updateTask } from '../api/taskApi.js'

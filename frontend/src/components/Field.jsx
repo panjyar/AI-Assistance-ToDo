@@ -1,3 +1,8 @@
+/**
+ * Functionality: Reusable form field component with label and error handling.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 export default function Field({ label, error, children }) {
   return (
     <label className="block">

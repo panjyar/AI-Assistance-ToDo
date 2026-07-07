@@ -1,3 +1,8 @@
+/**
+ * Functionality: Mongoose model representing a User in the database.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 const mongoose = require("mongoose");
 const bcrypt = require("bcryptjs");
 

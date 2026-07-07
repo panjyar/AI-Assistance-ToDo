@@ -1,3 +1,8 @@
+/**
+ * Functionality: Configures the base Axios client with interceptors for API requests.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 import axios from 'axios'
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'

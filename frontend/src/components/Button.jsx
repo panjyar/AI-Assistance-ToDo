@@ -1,3 +1,8 @@
+/**
+ * Functionality: Reusable UI button component with various styles and states.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 const variants = {
   primary: 'bg-slate-950 text-white hover:bg-slate-800 focus:ring-slate-300',
   secondary: 'bg-white text-slate-800 border border-slate-200 hover:bg-slate-50 focus:ring-slate-200',

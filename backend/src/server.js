@@ -1,3 +1,8 @@
+/**
+ * Functionality: Entry point for the backend server, starts listening on the configured port.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 require("dotenv").config();
 const app = require("./app");
 const connectDB = require("./config/db");

@@ -1,3 +1,8 @@
+/**
+ * Functionality: Page component for user login and registration.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { CheckCircle2, Sparkles } from 'lucide-react'

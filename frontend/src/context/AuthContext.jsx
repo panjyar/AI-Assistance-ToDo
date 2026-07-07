@@ -1,3 +1,8 @@
+/**
+ * Functionality: React context provider for managing user authentication state across the app.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 import { createContext, useContext, useEffect, useMemo, useState } from 'react'
 import { getMe, loginUser, signupUser } from '../api/authApi.js'
 

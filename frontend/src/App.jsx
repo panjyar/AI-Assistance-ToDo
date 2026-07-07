@@ -1,3 +1,8 @@
+/**
+ * Functionality: Root React component setting up routing and global providers.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 import { Navigate, Route, Routes } from 'react-router-dom'
 import { useAuth } from './context/AuthContext.jsx'
 import AuthPage from './pages/AuthPage.jsx'

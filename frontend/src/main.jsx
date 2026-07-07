@@ -1,3 +1,8 @@
+/**
+ * Functionality: Entry point for the React application, rendering the root component.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 import React from 'react'
 import ReactDOM from 'react-dom/client'
 import { BrowserRouter } from 'react-router-dom'

@@ -1,3 +1,8 @@
+/**
+ * Functionality: Application header component containing navigation and user controls.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 import { LogOut, Sparkles } from 'lucide-react'
 import { useAuth } from '../context/AuthContext.jsx'
 import Button from './Button.jsx'

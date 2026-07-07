@@ -1,3 +1,8 @@
+/**
+ * Functionality: Mongoose model representing a Task in the database.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 const mongoose = require("mongoose");
 
 const taskSchema = new mongoose.Schema(

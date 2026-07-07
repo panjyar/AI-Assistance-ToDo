@@ -1,3 +1,8 @@
+/**
+ * Functionality: React component for rendering a list of tasks with smooth animations.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 import React, { useState, useRef, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Check, Calendar, AlertCircle } from 'lucide-react'

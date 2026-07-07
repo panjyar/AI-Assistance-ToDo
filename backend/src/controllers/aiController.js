@@ -1,3 +1,8 @@
+/**
+ * Functionality: Handles AI-related requests, integrating with Google Gemini API for task suggestions.
+ * Date Written: 07 July 2026
+ * Owner: Pradip Kumar
+ */
 const asyncHandler = require("express-async-handler");
 const { GoogleGenerativeAI } = require("@google/generative-ai");
 

@@ -1,3 +1,8 @@
+/**
+ * Functionality: Utility functions for formatting and manipulating dates.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 export function formatDate(dateValue) {
   if (!dateValue) return 'No due date'
 

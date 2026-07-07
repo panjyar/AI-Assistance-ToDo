@@ -1,3 +1,8 @@
+/**
+ * Functionality: Manages user authentication including registration, login, and profile fetching.
+ * Date Written: 06 July 2026
+ * Owner: Pradip Kumar
+ */
 const asyncHandler = require("express-async-handler");
 const User = require("../models/User");
 const generateToken = require("../utils/generateToken");
